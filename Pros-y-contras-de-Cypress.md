@@ -1,4 +1,3 @@
-## Pros y Contras Herramienta Cypress
 | Pros                                                                                                | Contras                                                                                            |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | La herramienta cuenta con suficiente documentación en el sitio Web oficial para su implementación.    | El xpath, que es un elemento esencial para las pruebas con el patrón Page-Object en la ubicación de selectores en páginas dinámicas, debe ser instalada por aparte.    |
